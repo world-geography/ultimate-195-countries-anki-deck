@@ -9,7 +9,7 @@
 
 > ### 🔊 **v2.0.0 — Now with 390 native-grade Neural2 pronunciations for all 195 countries & capitals (5.47 MB, zero add-ons)**
 >
-> ### ⬇️ **[1-Click Download v2.0 `.apkg` (5.47 MB · GitHub Release) ↗](https://github.com/world-geography/ultimate-195-countries-anki-deck/releases/download/v2.0.0/World-Geography-Ultimate-195-Countries-v2.apkg)** &nbsp;|&nbsp; **[GitHub Raw Mirror ↗](https://github.com/world-geography/ultimate-195-countries-anki-deck/raw/main/dist/World-Geography-Ultimate-195-Countries-v2.apkg)**
+> ### ⬇️ **[1-Click Download v2.0 `.apkg` (5.47 MB · GitHub Release) ↗](https://github.com/world-geography/ultimate-195-countries-anki-deck/releases/download/v2.0.0/World-Geography-Ultimate-195-Countries-v2.apkg)** &nbsp;|&nbsp; **[Official Website Mirror ↗](https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries-v2.apkg)** &nbsp;|&nbsp; **[GitHub Raw Mirror ↗](https://github.com/world-geography/ultimate-195-countries-anki-deck/raw/main/dist/World-Geography-Ultimate-195-Countries-v2.apkg)**
 > **No CrowdAnki or TTS add-ons required** — double-click to import directly into **Anki Desktop** (2.1 / 23.x / 24.x+), **AnkiMobile (iOS)**, or **AnkiDroid (Android)** with native `[sound:...]` replay buttons and native Light & Dark Mode.
 >
 > **Need the lightweight Vector-Only v1.0 deck (3.10 MB, no audio)?** Preserved for full backward compatibility: [Download v1.0 `.apkg` (GitHub Direct) ↗](https://github.com/world-geography/ultimate-195-countries-anki-deck/raw/main/dist/World-Geography-Ultimate-195-Countries.apkg) &nbsp;|&nbsp; [Official Website Mirror ↗](https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries.apkg)
@@ -84,7 +84,7 @@ A museum-grade spaced-repetition geography deck covering **all 195 sovereign cou
 
 | Edition | Size | Media | Direct Download | SHA-256 |
 | :--- | :---: | :---: | :--- | :--- |
-| **v2.0.0 — Audio + Vector Atlas (Recommended)** | **5.47 MB** | 585 SVGs + 390 MP3s (975 total) | [GitHub Release v2.0.0](https://github.com/world-geography/ultimate-195-countries-anki-deck/releases/download/v2.0.0/World-Geography-Ultimate-195-Countries-v2.apkg) · [GitHub Raw](https://github.com/world-geography/ultimate-195-countries-anki-deck/raw/main/dist/World-Geography-Ultimate-195-Countries-v2.apkg) | `2830a1b85af467452fafb776bbeb4e17e7911cf5a5cf592f0c14bc6bac22dac8` |
+| **v2.0.0 — Audio + Vector Atlas (Recommended)** | **5.47 MB** | 585 SVGs + 390 MP3s (975 total) | [GitHub Release v2.0.0](https://github.com/world-geography/ultimate-195-countries-anki-deck/releases/download/v2.0.0/World-Geography-Ultimate-195-Countries-v2.apkg) · [Official Website Mirror](https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries-v2.apkg) · [GitHub Raw](https://github.com/world-geography/ultimate-195-countries-anki-deck/raw/main/dist/World-Geography-Ultimate-195-Countries-v2.apkg) | `2830a1b85af467452fafb776bbeb4e17e7911cf5a5cf592f0c14bc6bac22dac8` |
 | **v1.0.0 — Vector-Only (Legacy Compatible)** | 3.10 MB | 585 SVGs | [GitHub Raw](https://github.com/world-geography/ultimate-195-countries-anki-deck/raw/main/dist/World-Geography-Ultimate-195-Countries.apkg) · [Website Mirror](https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries.apkg) | `84c5b78345bdeaccf5f6d9554302704a012913d905fde37888f478fa1df871d8` |
 
 ---

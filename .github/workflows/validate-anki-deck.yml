@@ -34,11 +34,14 @@ jobs:
       - name: Run Node v1 + v2 schema, SVG, audio manifest, SHA-256, anti-spoiler & 2x preview test suites
         run: node --test tests/world-geography-anki-deck.test.mjs tests/world-geography-anki-deck-v2.test.mjs
 
-      - name: Verify official v1 website mirror HTTP 200, README previews & zero tracking params
+      - name: Verify official v2 & v1 website mirrors HTTP 200, README previews & zero tracking params
         run: |
-          STATUS=$(curl -sI -o /dev/null -w "%{http_code}" "https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries.apkg")
-          echo "Official v1 mirror HTTP status: $STATUS"
-          test "$STATUS" -eq 200
+          STATUS_V2=$(curl -sI -o /dev/null -w "%{http_code}" "https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries-v2.apkg")
+          echo "Official v2 mirror HTTP status: $STATUS_V2"
+          test "$STATUS_V2" -eq 200
+          STATUS_V1=$(curl -sI -o /dev/null -w "%{http_code}" "https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries.apkg")
+          echo "Official v1 mirror HTTP status: $STATUS_V1"
+          test "$STATUS_V1" -eq 200
           node -e '
             const fs = require("fs");
             const assert = require("assert");
@@ -54,12 +57,14 @@ jobs:
               assert.ok(readme.includes(p), "Missing preview in README: " + p);
               assert.ok(fs.existsSync(p), "Missing preview file: " + p);
             }
+            assert.ok(readme.includes("https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries-v2.apkg"), "Missing official v2 website mirror link in README");
             assert.ok(readme.includes("World-Geography-Ultimate-195-Countries-v2.apkg"), "Missing v2 .apkg link in README");
+            assert.ok(readme.includes("https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries.apkg"), "Missing official v1 website mirror link in README");
             assert.ok(readme.includes("World-Geography-Ultimate-195-Countries.apkg"), "Missing v1 compatibility link in README");
             assert.ok(readme.includes("https://docs.google.com/spreadsheets/d/1oJOqMauU2x00x6tyKpetIwZE84V7xl0VUBtNTUbSTYU/edit?usp=sharing"), "Missing live Google Sheet URL");
             for (const f of ["README.md", "manifest.json", "data/pronunciations-manifest.json", "data/pronunciation-lexicon.json", "templates/anki_templates_v2.json"]) {
               const content = fs.readFileSync(f, "utf8").toLowerCase();
               assert.ok(!content.includes("utm_"), "Found utm_ tracking param in " + f);
             }
-            console.log("Mirror HTTP 200, README v2+v1 links, previews & zero-utm verification passed.");
+            console.log("Official v2 & v1 mirror HTTP 200, README links, previews & zero-utm verification passed.");
           '
