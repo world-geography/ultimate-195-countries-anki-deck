@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://world-geography.com/schemas/world-geography-anki-deck-1.0.0.schema.json",
+  "title": "World Geography Ultimate 195-Country Anki Deck Dataset Schema (v1.0.0)",
+  "description": "Authoritative 195 sovereign countries dataset (193 UN Member States + Vatican City + Palestine) for datasets/world-geography-anki-deck@1.0.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dataset_id",
+    "version",
+    "generated_at",
+    "license",
+    "sources",
+    "count",
+    "continent_counts",
+    "countries"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "world-geography-anki-deck"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "generated_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code_and_templates", "data_and_media", "attribution"],
+      "properties": {
+        "code_and_templates": { "type": "string", "minLength": 1 },
+        "data_and_media": { "type": "string", "minLength": 1 },
+        "attribution": { "type": "string", "minLength": 1 }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "count": {
+      "const": 195
+    },
+    "continent_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["Africa", "Americas", "Asia", "Europe", "Oceania"],
+      "properties": {
+        "Africa": { "type": "integer", "minimum": 1 },
+        "Americas": { "type": "integer", "minimum": 1 },
+        "Asia": { "type": "integer", "minimum": 1 },
+        "Europe": { "type": "integer", "minimum": 1 },
+        "Oceania": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "countries": {
+      "type": "array",
+      "minItems": 195,
+      "maxItems": 195,
+      "items": { "$ref": "#/$defs/countryRecord" }
+    }
+  },
+  "$defs": {
+    "countryRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "iso2",
+        "iso3",
+        "name_en",
+        "capital_en",
+        "name_zh",
+        "capital_zh",
+        "continent",
+        "continent_zh",
+        "subregion",
+        "subregion_zh",
+        "un_status",
+        "practice_url",
+        "map_quiz_url",
+        "capitals_quiz_url",
+        "flags_quiz_url",
+        "flag_svg",
+        "silhouette_svg",
+        "locator_svg",
+        "uses_microstate_halo",
+        "tags"
+      ],
+      "properties": {
+        "iso2": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "iso3": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 2
+        },
+        "capital_en": {
+          "type": "string",
+          "minLength": 2
+        },
+        "name_zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "capital_zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "continent": {
+          "type": "string",
+          "enum": ["Africa", "Americas", "Asia", "Europe", "Oceania"]
+        },
+        "continent_zh": {
+          "type": "string",
+          "enum": ["非洲", "美洲", "亚洲", "欧洲", "大洋洲"]
+        },
+        "subregion": {
+          "type": "string",
+          "enum": [
+            "Australia and New Zealand",
+            "Caribbean",
+            "Central America",
+            "Central Asia",
+            "Eastern Africa",
+            "Eastern Asia",
+            "Eastern Europe",
+            "Melanesia",
+            "Micronesia",
+            "Middle Africa",
+            "Northern Africa",
+            "Northern America",
+            "Northern Europe",
+            "Polynesia",
+            "South America",
+            "Southeast Asia",
+            "Southern Africa",
+            "Southern Asia",
+            "Southern Europe",
+            "Western Africa",
+            "Western Asia",
+            "Western Europe"
+          ]
+        },
+        "subregion_zh": {
+          "type": "string",
+          "minLength": 2
+        },
+        "un_status": {
+          "type": "string",
+          "enum": ["UN Member State", "UN Permanent Observer State"]
+        },
+        "practice_url": {
+          "type": "string",
+          "pattern": "^https://world-geography\\.com/(africa|americas|asia|europe|oceania)/$"
+        },
+        "map_quiz_url": {
+          "type": "string",
+          "pattern": "^https://world-geography\\.com/(africa|americas|asia|europe|oceania)-map-quiz/$"
+        },
+        "capitals_quiz_url": {
+          "type": "string",
+          "pattern": "^https://world-geography\\.com/(africa|americas|asia|europe|oceania)-capitals-quiz/$"
+        },
+        "flags_quiz_url": {
+          "type": "string",
+          "pattern": "^https://world-geography\\.com/(africa|americas|asia|europe|oceania)-flags-quiz/$"
+        },
+        "flag_svg": {
+          "type": "string",
+          "pattern": "^wg-flag-[a-z]{2}\\.svg$"
+        },
+        "silhouette_svg": {
+          "type": "string",
+          "pattern": "^wg-silhouette-[a-z]{2}\\.svg$"
+        },
+        "locator_svg": {
+          "type": "string",
+          "pattern": "^wg-locator-[a-z]{2}\\.svg$"
+        },
+        "uses_microstate_halo": {
+          "type": "boolean"
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "string",
+            "pattern": "^wg::(continent|subregion)::[A-Za-z0-9_]+$"
+          }
+        }
+      }
+    }
+  }
+}

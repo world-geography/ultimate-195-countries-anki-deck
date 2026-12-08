@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "world-geography-anki-deck",
+  "version": "1.0.0",
+  "title": "World Geography — Ultimate 195 Countries (Playable Atlas Anki Deck)",
+  "createdAt": "2026-12-08",
+  "primarySite": "https://world-geography.com/",
+  "distribution": [
+    "AnkiWeb Shared Decks",
+    "GitHub Release",
+    "Educator & Geography Communities"
+  ],
+  "license": {
+    "codeAndTemplates": "MIT",
+    "dataAndMedia": "CC BY 4.0 / Natural Earth Public Domain / Wikimedia Commons Public Domain"
+  },
+  "counts": {
+    "countries": 195,
+    "unMemberStates": 193,
+    "unPermanentObserverStates": 2,
+    "notes": 195,
+    "cardTemplates": 3,
+    "cards": 585,
+    "media_svgs": 585,
+    "microstateHalos": 66,
+    "previews": 6
+  },
+  "deck": {
+    "artifact": "dist/World-Geography-Ultimate-195-Countries.apkg",
+    "modelName": "World Geography — Playable Atlas 195",
+    "modelId": 1609459201,
+    "deckName": "World Geography — Ultimate 195 Countries (Playable Atlas)",
+    "deckId": 2059400195,
+    "tagScheme": [
+      "wg::continent::<Continent>",
+      "wg::subregion::<UN_Subregion>"
+    ]
+  },
+  "canonicalPracticeUrls": [
+    "https://world-geography.com/africa/",
+    "https://world-geography.com/americas/",
+    "https://world-geography.com/asia/",
+    "https://world-geography.com/europe/",
+    "https://world-geography.com/oceania/"
+  ],
+  "files": {
+    "dataset": "data/countries-195.json",
+    "schema": "schema.json",
+    "templates": "templates/anki_templates.json",
+    "apkg": "dist/World-Geography-Ultimate-195-Countries.apkg",
+    "mediaDir": "media/",
+    "previews": [
+      "previews/card1-map-front-light-desktop.png",
+      "previews/card1-map-back-light-desktop.png",
+      "previews/card1-map-back-dark-desktop.png",
+      "previews/card2-capital-back-dark-mobile.png",
+      "previews/card3-flag-silhouette-front-light-mobile.png",
+      "previews/card3-flag-silhouette-back-dark-mobile.png"
+    ],
+    "scripts": [
+      "scripts/generate_dataset_and_media.mjs",
+      "scripts/build_anki_deck.py",
+      "scripts/verify_anki_deck.py",
+      "scripts/render_previews.mjs"
+    ],
+    "tests": [
+      "tests/world-geography-anki-deck.test.mjs"
+    ]
+  }
+}
