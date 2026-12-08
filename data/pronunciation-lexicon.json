@@ -1,0 +1,1131 @@
+{
+  "schemaVersion": "1.0.0",
+  "voiceDefault": "en-US-Neural2-J",
+  "alphabet": "ipa",
+  "description": "Curated IPA and SSML pronunciation overrides for notoriously mispronounced, diacritic-bearing, and non-English sovereign country and capital names (aligned 100% to world-geography-anki-deck / world-geography.com 195-country canonical list).",
+  "entries": [
+    {
+      "key": "capital:BF",
+      "iso2": "BF",
+      "type": "capital",
+      "text": "Ouagadougou",
+      "ipa": "ˌwɑːɡəˈduːɡuː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌwɑːɡəˈduːɡuː\">Ouagadougou</phoneme>",
+      "note": "Burkina Faso — wah-guh-DOO-goo"
+    },
+    {
+      "key": "capital:IS",
+      "iso2": "IS",
+      "type": "capital",
+      "text": "Reykjavik",
+      "ipa": "ˈɹeɪkjəvɪk",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈɹeɪkjəvɪk\">Reykjavik</phoneme>",
+      "note": "Iceland — RAY-kyuh-vik"
+    },
+    {
+      "key": "capital:SI",
+      "iso2": "SI",
+      "type": "capital",
+      "text": "Ljubljana",
+      "ipa": "luːbliˈɑːnə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"luːbliˈɑːnə\">Ljubljana</phoneme>",
+      "note": "Slovenia — loo-blee-AH-nuh"
+    },
+    {
+      "key": "capital:LK",
+      "iso2": "LK",
+      "type": "capital",
+      "text": "Sri Jayawardenepura Kotte",
+      "ipa": "ʃɹiː ˌdʒaɪəˌwɔːɹdənəˈpʊɹə ˈkoʊteɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ʃɹiː\">Sri</phoneme> <phoneme alphabet=\"ipa\" ph=\"ˌdʒaɪəˌwɔːɹdənəˈpʊɹə\">Jayawardenepura</phoneme> <phoneme alphabet=\"ipa\" ph=\"ˈkoʊteɪ\">Kotte</phoneme>",
+      "speakingRate": 0.98,
+      "note": "Sri Lanka — shree jy-uh-wor-duh-nuh-POO-ruh KOH-tay"
+    },
+    {
+      "key": "capital:TD",
+      "iso2": "TD",
+      "type": "capital",
+      "text": "N'Djamena",
+      "ipa": "əndʒɑːˈmeɪnə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"əndʒɑːˈmeɪnə\">N&apos;Djamena</phoneme>",
+      "note": "Chad — en-jah-MAY-nuh"
+    },
+    {
+      "key": "capital:CI",
+      "iso2": "CI",
+      "type": "capital",
+      "text": "Yamoussoukro",
+      "ipa": "ˌjɑːmuːˈsuːkɹoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌjɑːmuːˈsuːkɹoʊ\">Yamoussoukro</phoneme>",
+      "note": "Ivory Coast — yah-moo-SOO-kroh"
+    },
+    {
+      "key": "capital:HN",
+      "iso2": "HN",
+      "type": "capital",
+      "text": "Tegucigalpa",
+      "ipa": "təˌɡuːsiˈɡɑːlpə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"təˌɡuːsiˈɡɑːlpə\">Tegucigalpa</phoneme>",
+      "note": "Honduras — tuh-goo-see-GAHL-puh"
+    },
+    {
+      "key": "capital:TM",
+      "iso2": "TM",
+      "type": "capital",
+      "text": "Ashgabat",
+      "ipa": "ˌɑːʃɡəˈbɑːt",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌɑːʃɡəˈbɑːt\">Ashgabat</phoneme>",
+      "note": "Turkmenistan — ahsh-guh-BAHT"
+    },
+    {
+      "key": "capital:MD",
+      "iso2": "MD",
+      "type": "capital",
+      "text": "Chișinău",
+      "ipa": "ˌkiːʃiˈnaʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌkiːʃiˈnaʊ\">Chișinău</phoneme>",
+      "note": "Moldova — kee-shee-NOW"
+    },
+    {
+      "key": "capital:BT",
+      "iso2": "BT",
+      "type": "capital",
+      "text": "Thimphu",
+      "ipa": "tɪmˈpuː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"tɪmˈpuː\">Thimphu</phoneme>",
+      "note": "Bhutan — tim-POO"
+    },
+    {
+      "key": "capital:BI",
+      "iso2": "BI",
+      "type": "capital",
+      "text": "Gitega",
+      "ipa": "ɡiˈteɪɡə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ɡiˈteɪɡə\">Gitega</phoneme>",
+      "note": "Burundi — gee-TAY-guh"
+    },
+    {
+      "key": "capital:MG",
+      "iso2": "MG",
+      "type": "capital",
+      "text": "Antananarivo",
+      "ipa": "ˌæntəˌnænəˈɹiːvoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌæntəˌnænəˈɹiːvoʊ\">Antananarivo</phoneme>",
+      "note": "Madagascar — an-tuh-nan-uh-REE-voh"
+    },
+    {
+      "key": "capital:BN",
+      "iso2": "BN",
+      "type": "capital",
+      "text": "Bandar Seri Begawan",
+      "ipa": "ˈbɑːndɑːɹ ˈsɛɹi bəˈɡɑːwən",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈbɑːndɑːɹ\">Bandar</phoneme> <phoneme alphabet=\"ipa\" ph=\"ˈsɛɹi\">Seri</phoneme> <phoneme alphabet=\"ipa\" ph=\"bəˈɡɑːwən\">Begawan</phoneme>",
+      "note": "Brunei — BAHN-dar SEH-ree buh-GAH-wun"
+    },
+    {
+      "key": "capital:MM",
+      "iso2": "MM",
+      "type": "capital",
+      "text": "Naypyidaw",
+      "ipa": "ˌneɪpiˈdɔː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌneɪpiˈdɔː\">Naypyidaw</phoneme>",
+      "note": "Myanmar — nay-pee-DAW"
+    },
+    {
+      "key": "capital:TJ",
+      "iso2": "TJ",
+      "type": "capital",
+      "text": "Dushanbe",
+      "ipa": "duːˈʃɑːnbeɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"duːˈʃɑːnbeɪ\">Dushanbe</phoneme>",
+      "note": "Tajikistan — doo-SHAHN-bay"
+    },
+    {
+      "key": "capital:KG",
+      "iso2": "KG",
+      "type": "capital",
+      "text": "Bishkek",
+      "ipa": "bɪʃˈkɛk",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɪʃˈkɛk\">Bishkek</phoneme>",
+      "note": "Kyrgyzstan — bish-KEK"
+    },
+    {
+      "key": "capital:GE",
+      "iso2": "GE",
+      "type": "capital",
+      "text": "Tbilisi",
+      "ipa": "təˈbliːsi",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"təˈbliːsi\">Tbilisi</phoneme>",
+      "note": "Georgia — tuh-BLEE-see"
+    },
+    {
+      "key": "capital:AM",
+      "iso2": "AM",
+      "type": "capital",
+      "text": "Yerevan",
+      "ipa": "ˌjɛɹəˈvɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌjɛɹəˈvɑːn\">Yerevan</phoneme>",
+      "note": "Armenia — yeh-ruh-VAHN"
+    },
+    {
+      "key": "capital:TG",
+      "iso2": "TG",
+      "type": "capital",
+      "text": "Lomé",
+      "ipa": "loʊˈmeɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"loʊˈmeɪ\">Lomé</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Togo — loh-MAY"
+    },
+    {
+      "key": "capital:MR",
+      "iso2": "MR",
+      "type": "capital",
+      "text": "Nouakchott",
+      "ipa": "nwɑːkˈʃɒt",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"nwɑːkˈʃɒt\">Nouakchott</phoneme>",
+      "note": "Mauritania — nwahk-SHOT"
+    },
+    {
+      "key": "capital:GN",
+      "iso2": "GN",
+      "type": "capital",
+      "text": "Conakry",
+      "ipa": "ˈkɒnəkɹi",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkɒnəkɹi\">Conakry</phoneme>",
+      "note": "Guinea — KON-uh-kree"
+    },
+    {
+      "key": "capital:SZ",
+      "iso2": "SZ",
+      "type": "capital",
+      "text": "Mbabane",
+      "ipa": "əmbɑːˈbɑːneɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"əmbɑːˈbɑːneɪ\">Mbabane</phoneme>",
+      "note": "Eswatini — um-bah-BAH-nay"
+    },
+    {
+      "key": "capital:BW",
+      "iso2": "BW",
+      "type": "capital",
+      "text": "Gaborone",
+      "ipa": "ˌɡæbəˈɹoʊni",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌɡæbəˈɹoʊni\">Gaborone</phoneme>",
+      "note": "Botswana — gab-uh-ROH-nee"
+    },
+    {
+      "key": "capital:NA",
+      "iso2": "NA",
+      "type": "capital",
+      "text": "Windhoek",
+      "ipa": "ˈvɪnthʊk",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈvɪnthʊk\">Windhoek</phoneme>",
+      "note": "Namibia — VINT-hook"
+    },
+    {
+      "key": "capital:MZ",
+      "iso2": "MZ",
+      "type": "capital",
+      "text": "Maputo",
+      "ipa": "məˈpuːtoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"məˈpuːtoʊ\">Maputo</phoneme>",
+      "note": "Mozambique — muh-POO-toh"
+    },
+    {
+      "key": "capital:MW",
+      "iso2": "MW",
+      "type": "capital",
+      "text": "Lilongwe",
+      "ipa": "lɪˈlɒŋɡweɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"lɪˈlɒŋɡweɪ\">Lilongwe</phoneme>",
+      "note": "Malawi — li-LONG-way"
+    },
+    {
+      "key": "capital:RW",
+      "iso2": "RW",
+      "type": "capital",
+      "text": "Kigali",
+      "ipa": "kɪˈɡɑːli",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"kɪˈɡɑːli\">Kigali</phoneme>",
+      "note": "Rwanda — ki-GAH-lee"
+    },
+    {
+      "key": "capital:DJ",
+      "iso2": "DJ",
+      "type": "capital",
+      "text": "Djibouti",
+      "ipa": "dʒɪˈbuːti",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"dʒɪˈbuːti\">Djibouti</phoneme>",
+      "note": "Djibouti — ji-BOO-tee"
+    },
+    {
+      "key": "capital:ER",
+      "iso2": "ER",
+      "type": "capital",
+      "text": "Asmara",
+      "ipa": "æzˈmɑːɹə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"æzˈmɑːɹə\">Asmara</phoneme>",
+      "note": "Eritrea — az-MAH-ruh"
+    },
+    {
+      "key": "capital:SB",
+      "iso2": "SB",
+      "type": "capital",
+      "text": "Honiara",
+      "ipa": "ˌhoʊniˈɑːɹə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌhoʊniˈɑːɹə\">Honiara</phoneme>",
+      "note": "Solomon Islands — hoh-nee-AH-ruh"
+    },
+    {
+      "key": "capital:VU",
+      "iso2": "VU",
+      "type": "capital",
+      "text": "Port Vila",
+      "ipa": "pɔːɹt ˈviːlə",
+      "ssmlInner": "Port <phoneme alphabet=\"ipa\" ph=\"ˈviːlə\">Vila</phoneme>",
+      "note": "Vanuatu — port VEE-luh"
+    },
+    {
+      "key": "capital:TO",
+      "iso2": "TO",
+      "type": "capital",
+      "text": "Nuku'alofa",
+      "ipa": "ˌnuːkuːəˈloʊfə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌnuːkuːəˈloʊfə\">Nuku&apos;alofa</phoneme>",
+      "note": "Tonga — noo-koo-uh-LOH-fuh"
+    },
+    {
+      "key": "capital:TV",
+      "iso2": "TV",
+      "type": "capital",
+      "text": "Funafuti",
+      "ipa": "ˌfuːnəˈfuːti",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌfuːnəˈfuːti\">Funafuti</phoneme>",
+      "note": "Tuvalu — foo-nuh-FOO-tee"
+    },
+    {
+      "key": "capital:FM",
+      "iso2": "FM",
+      "type": "capital",
+      "text": "Palikir",
+      "ipa": "ˈpælɪkɪɹ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈpælɪkɪɹ\">Palikir</phoneme>",
+      "note": "Micronesia — PAL-ih-keer"
+    },
+    {
+      "key": "capital:MH",
+      "iso2": "MH",
+      "type": "capital",
+      "text": "Majuro",
+      "ipa": "ˈmædʒʊɹoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈmædʒʊɹoʊ\">Majuro</phoneme>",
+      "note": "Marshall Islands — MAJ-uh-roh"
+    },
+    {
+      "key": "capital:PW",
+      "iso2": "PW",
+      "type": "capital",
+      "text": "Ngerulmud",
+      "ipa": "ŋəˈɹuːlmʊd",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ŋəˈɹuːlmʊd\">Ngerulmud</phoneme>",
+      "note": "Palau — ngeh-ROOL-mud"
+    },
+    {
+      "key": "capital:ME",
+      "iso2": "ME",
+      "type": "capital",
+      "text": "Podgorica",
+      "ipa": "ˈpɒdɡɒɹɪtsə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈpɒdɡɒɹɪtsə\">Podgorica</phoneme>",
+      "note": "Montenegro — POD-goh-reet-suh"
+    },
+    {
+      "key": "capital:MK",
+      "iso2": "MK",
+      "type": "capital",
+      "text": "Skopje",
+      "ipa": "ˈskoʊpjɛ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈskoʊpjɛ\">Skopje</phoneme>",
+      "note": "North Macedonia — SKOHP-yeh"
+    },
+    {
+      "key": "capital:BA",
+      "iso2": "BA",
+      "type": "capital",
+      "text": "Sarajevo",
+      "ipa": "ˌsæɹəˈjeɪvoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌsæɹəˈjeɪvoʊ\">Sarajevo</phoneme>",
+      "note": "Bosnia and Herzegovina — sair-uh-YAY-voh"
+    },
+    {
+      "key": "capital:HR",
+      "iso2": "HR",
+      "type": "capital",
+      "text": "Zagreb",
+      "ipa": "ˈzɑːɡɹɛb",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈzɑːɡɹɛb\">Zagreb</phoneme>",
+      "note": "Croatia — ZAH-greb"
+    },
+    {
+      "key": "capital:LT",
+      "iso2": "LT",
+      "type": "capital",
+      "text": "Vilnius",
+      "ipa": "ˈvɪlniəs",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈvɪlniəs\">Vilnius</phoneme>",
+      "note": "Lithuania — VIL-nee-us"
+    },
+    {
+      "key": "capital:EE",
+      "iso2": "EE",
+      "type": "capital",
+      "text": "Tallinn",
+      "ipa": "ˈtɑːlɪn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈtɑːlɪn\">Tallinn</phoneme>",
+      "note": "Estonia — TAH-lin"
+    },
+    {
+      "key": "capital:LV",
+      "iso2": "LV",
+      "type": "capital",
+      "text": "Riga",
+      "ipa": "ˈɹiːɡə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈɹiːɡə\">Riga</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Latvia — REE-guh"
+    },
+    {
+      "key": "capital:SK",
+      "iso2": "SK",
+      "type": "capital",
+      "text": "Bratislava",
+      "ipa": "ˌbɹɑːtɪˈslɑːvə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌbɹɑːtɪˈslɑːvə\">Bratislava</phoneme>",
+      "note": "Slovakia — brah-tih-SLAH-vuh"
+    },
+    {
+      "key": "capital:RO",
+      "iso2": "RO",
+      "type": "capital",
+      "text": "Bucharest",
+      "ipa": "ˈbuːkəɹɛst",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈbuːkəɹɛst\">Bucharest</phoneme>",
+      "note": "Romania — BOO-kuh-rest"
+    },
+    {
+      "key": "capital:UA",
+      "iso2": "UA",
+      "type": "capital",
+      "text": "Kyiv",
+      "ipa": "ˈkiːɪv",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkiːɪv\">Kyiv</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Ukraine — KEE-iv"
+    },
+    {
+      "key": "capital:UZ",
+      "iso2": "UZ",
+      "type": "capital",
+      "text": "Tashkent",
+      "ipa": "tæʃˈkɛnt",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"tæʃˈkɛnt\">Tashkent</phoneme>",
+      "note": "Uzbekistan — tash-KENT"
+    },
+    {
+      "key": "capital:MN",
+      "iso2": "MN",
+      "type": "capital",
+      "text": "Ulaanbaatar",
+      "ipa": "ˌuːlɑːnˈbɑːtɑːɹ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌuːlɑːnˈbɑːtɑːɹ\">Ulaanbaatar</phoneme>",
+      "note": "Mongolia — oo-lahn-BAH-tar"
+    },
+    {
+      "key": "capital:LA",
+      "iso2": "LA",
+      "type": "capital",
+      "text": "Vientiane",
+      "ipa": "vjɛnˈtjɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"vjɛnˈtjɑːn\">Vientiane</phoneme>",
+      "note": "Laos — vyen-TYAHN"
+    },
+    {
+      "key": "capital:KH",
+      "iso2": "KH",
+      "type": "capital",
+      "text": "Phnom Penh",
+      "ipa": "pəˌnɒm ˈpɛn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"pəˈnɒm\">Phnom</phoneme> <phoneme alphabet=\"ipa\" ph=\"ˈpɛn\">Penh</phoneme>",
+      "note": "Cambodia — puh-NOM PEN"
+    },
+    {
+      "key": "capital:NP",
+      "iso2": "NP",
+      "type": "capital",
+      "text": "Kathmandu",
+      "ipa": "ˌkætmænˈduː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌkætmænˈduː\">Kathmandu</phoneme>",
+      "note": "Nepal — kat-man-DOO"
+    },
+    {
+      "key": "capital:MV",
+      "iso2": "MV",
+      "type": "capital",
+      "text": "Malé",
+      "ipa": "ˈmɑːleɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈmɑːleɪ\">Malé</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Maldives — MAH-lay"
+    },
+    {
+      "key": "capital:BH",
+      "iso2": "BH",
+      "type": "capital",
+      "text": "Manama",
+      "ipa": "məˈnæmə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"məˈnæmə\">Manama</phoneme>",
+      "note": "Bahrain — muh-NAM-uh"
+    },
+    {
+      "key": "capital:OM",
+      "iso2": "OM",
+      "type": "capital",
+      "text": "Muscat",
+      "ipa": "ˈmʌskæt",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈmʌskæt\">Muscat</phoneme>",
+      "note": "Oman — MUS-kat"
+    },
+    {
+      "key": "capital:YE",
+      "iso2": "YE",
+      "type": "capital",
+      "text": "Sana'a",
+      "ipa": "sɑːnˈɑː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"sɑːnˈɑː\">Sana&apos;a</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Yemen — sahn-AH"
+    },
+    {
+      "key": "capital:SR",
+      "iso2": "SR",
+      "type": "capital",
+      "text": "Paramaribo",
+      "ipa": "ˌpæɹəˈmæɹɪboʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌpæɹəˈmæɹɪboʊ\">Paramaribo</phoneme>",
+      "note": "Suriname — par-uh-MAR-ih-boh"
+    },
+    {
+      "key": "capital:BZ",
+      "iso2": "BZ",
+      "type": "capital",
+      "text": "Belmopan",
+      "ipa": "ˌbɛlmoʊˈpæn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌbɛlmoʊˈpæn\">Belmopan</phoneme>",
+      "note": "Belize — bel-moh-PAN"
+    },
+    {
+      "key": "capital:PY",
+      "iso2": "PY",
+      "type": "capital",
+      "text": "Asunción",
+      "ipa": "ɑːˌsuːnsiˈoʊn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ɑːˌsuːnsiˈoʊn\">Asunción</phoneme>",
+      "note": "Paraguay — ah-soon-see-OHN"
+    },
+    {
+      "key": "capital:UY",
+      "iso2": "UY",
+      "type": "capital",
+      "text": "Montevideo",
+      "ipa": "ˌmɒntɪvɪˈdeɪoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌmɒntɪvɪˈdeɪoʊ\">Montevideo</phoneme>",
+      "note": "Uruguay — mon-tih-vih-DAY-oh"
+    },
+    {
+      "key": "capital:EC",
+      "iso2": "EC",
+      "type": "capital",
+      "text": "Quito",
+      "ipa": "ˈkiːtoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkiːtoʊ\">Quito</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Ecuador — KEE-toh"
+    },
+    {
+      "key": "capital:BO",
+      "iso2": "BO",
+      "type": "capital",
+      "text": "Sucre",
+      "ipa": "ˈsuːkɹeɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈsuːkɹeɪ\">Sucre</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Bolivia — SOO-kray"
+    },
+    {
+      "key": "capital:CM",
+      "iso2": "CM",
+      "type": "capital",
+      "text": "Yaoundé",
+      "ipa": "jɑːˈuːndeɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"jɑːˈuːndeɪ\">Yaoundé</phoneme>",
+      "note": "Cameroon — yah-OON-day"
+    },
+    {
+      "key": "capital:BR",
+      "iso2": "BR",
+      "type": "capital",
+      "text": "Brasília",
+      "ipa": "bɹəˈzɪliə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɹəˈzɪliə\">Brasília</phoneme>",
+      "note": "Brazil — bruh-ZIL-ee-uh"
+    },
+    {
+      "key": "capital:CO",
+      "iso2": "CO",
+      "type": "capital",
+      "text": "Bogotá",
+      "ipa": "ˌboʊɡəˈtɑː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌboʊɡəˈtɑː\">Bogotá</phoneme>",
+      "note": "Colombia — boh-guh-TAH"
+    },
+    {
+      "key": "capital:CR",
+      "iso2": "CR",
+      "type": "capital",
+      "text": "San José",
+      "ipa": "sæn hoʊˈzeɪ",
+      "ssmlInner": "San <phoneme alphabet=\"ipa\" ph=\"hoʊˈzeɪ\">José</phoneme>",
+      "note": "Costa Rica — san hoh-ZAY"
+    },
+    {
+      "key": "capital:AD",
+      "iso2": "AD",
+      "type": "capital",
+      "text": "Andorra la Vella",
+      "ipa": "ænˈdɔːɹə lɑː ˈveɪjə",
+      "ssmlInner": "Andorra <phoneme alphabet=\"ipa\" ph=\"lɑː\">la</phoneme> <phoneme alphabet=\"ipa\" ph=\"ˈveɪjə\">Vella</phoneme>",
+      "note": "Andorra — an-DOR-uh lah VAY-yuh"
+    },
+    {
+      "key": "capital:GQ",
+      "iso2": "GQ",
+      "type": "capital",
+      "text": "Ciudad de la Paz",
+      "ipa": "sjuːˈdɑːd deɪ lɑː ˈpɑːz",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"sjuːˈdɑːd\">Ciudad</phoneme> <phoneme alphabet=\"ipa\" ph=\"deɪ\">de</phoneme> <phoneme alphabet=\"ipa\" ph=\"lɑː\">la</phoneme> <phoneme alphabet=\"ipa\" ph=\"ˈpɑːz\">Paz</phoneme>",
+      "note": "Equatorial Guinea — syoo-DAHD day lah PAHZ"
+    },
+    {
+      "key": "capital:LI",
+      "iso2": "LI",
+      "type": "capital",
+      "text": "Vaduz",
+      "ipa": "fɑːˈduːts",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"fɑːˈduːts\">Vaduz</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Liechtenstein — fah-DOOTS"
+    },
+    {
+      "key": "capital:HT",
+      "iso2": "HT",
+      "type": "capital",
+      "text": "Port-au-Prince",
+      "ipa": "ˌpɔːɹtoʊˈpɹɪns",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌpɔːɹtoʊˈpɹɪns\">Port-au-Prince</phoneme>",
+      "note": "Haiti — por-toh-PRINS"
+    },
+    {
+      "key": "capital:LC",
+      "iso2": "LC",
+      "type": "capital",
+      "text": "Castries",
+      "ipa": "kæsˈtɹiːz",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"kæsˈtɹiːz\">Castries</phoneme>",
+      "note": "Saint Lucia — kas-TREEZ"
+    },
+    {
+      "key": "capital:KN",
+      "iso2": "KN",
+      "type": "capital",
+      "text": "Basseterre",
+      "ipa": "bæsˈtɛɹ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bæsˈtɛɹ\">Basseterre</phoneme>",
+      "note": "Saint Kitts and Nevis — bass-TAIR"
+    },
+    {
+      "key": "capital:DM",
+      "iso2": "DM",
+      "type": "capital",
+      "text": "Roseau",
+      "ipa": "ɹoʊˈzoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ɹoʊˈzoʊ\">Roseau</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Dominica — roh-ZOH"
+    },
+    {
+      "key": "capital:GD",
+      "iso2": "GD",
+      "type": "capital",
+      "text": "St. George's",
+      "ipa": "seɪnt ˈdʒɔːɹdʒɪz",
+      "ssmlInner": "<sub alias=\"Saint George&apos;s\">St. George&apos;s</sub>",
+      "note": "Grenada — expand St. to Saint so TTS never says Street"
+    },
+    {
+      "key": "capital:NE",
+      "iso2": "NE",
+      "type": "capital",
+      "text": "Niamey",
+      "ipa": "niˈɑːmeɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"niˈɑːmeɪ\">Niamey</phoneme>",
+      "note": "Niger — nee-AH-may"
+    },
+    {
+      "key": "capital:LS",
+      "iso2": "LS",
+      "type": "capital",
+      "text": "Maseru",
+      "ipa": "ˈmæzəɹuː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈmæzəɹuː\">Maseru</phoneme>",
+      "note": "Lesotho — MAZ-uh-roo"
+    },
+    {
+      "key": "capital:CF",
+      "iso2": "CF",
+      "type": "capital",
+      "text": "Bangui",
+      "ipa": "bɑːŋˈɡiː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɑːŋˈɡiː\">Bangui</phoneme>",
+      "note": "Central African Republic — bahng-GEE"
+    },
+    {
+      "key": "capital:CV",
+      "iso2": "CV",
+      "type": "capital",
+      "text": "Praia",
+      "ipa": "ˈpɹaɪə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈpɹaɪə\">Praia</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Cape Verde — PRY-uh"
+    },
+    {
+      "key": "capital:ST",
+      "iso2": "ST",
+      "type": "capital",
+      "text": "São Tomé",
+      "ipa": "saʊ toʊˈmeɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"saʊ\">São</phoneme> <phoneme alphabet=\"ipa\" ph=\"toʊˈmeɪ\">Tomé</phoneme>",
+      "note": "São Tomé and Príncipe — sow toh-MAY"
+    },
+    {
+      "key": "capital:NR",
+      "iso2": "NR",
+      "type": "capital",
+      "text": "Yaren",
+      "ipa": "ˈjɑːɹən",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈjɑːɹən\">Yaren</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Nauru — YAH-ren"
+    },
+    {
+      "key": "capital:KI",
+      "iso2": "KI",
+      "type": "capital",
+      "text": "South Tarawa",
+      "ipa": "saʊθ ˈtæɹəwə",
+      "ssmlInner": "South <phoneme alphabet=\"ipa\" ph=\"ˈtæɹəwə\">Tarawa</phoneme>",
+      "note": "Kiribati — south TAR-uh-wuh"
+    },
+    {
+      "key": "capital:AU",
+      "iso2": "AU",
+      "type": "capital",
+      "text": "Canberra",
+      "ipa": "ˈkænbɹə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkænbɹə\">Canberra</phoneme>",
+      "note": "Australia — KAN-bruh"
+    },
+    {
+      "key": "capital:AZ",
+      "iso2": "AZ",
+      "type": "capital",
+      "text": "Baku",
+      "ipa": "bɑːˈkuː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɑːˈkuː\">Baku</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Azerbaijan — bah-KOO"
+    },
+    {
+      "key": "capital:QA",
+      "iso2": "QA",
+      "type": "capital",
+      "text": "Doha",
+      "ipa": "ˈdoʊhɑː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈdoʊhɑː\">Doha</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Qatar — DOH-hah"
+    },
+    {
+      "key": "capital:KZ",
+      "iso2": "KZ",
+      "type": "capital",
+      "text": "Astana",
+      "ipa": "ɑːstəˈnɑː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ɑːstəˈnɑː\">Astana</phoneme>",
+      "note": "Kazakhstan — ah-stuh-NAH"
+    },
+    {
+      "key": "capital:KP",
+      "iso2": "KP",
+      "type": "capital",
+      "text": "Pyongyang",
+      "ipa": "pjɒŋˈjæŋ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"pjɒŋˈjæŋ\">Pyongyang</phoneme>",
+      "note": "North Korea — pyong-YANG"
+    },
+    {
+      "key": "capital:BJ",
+      "iso2": "BJ",
+      "type": "capital",
+      "text": "Porto-Novo",
+      "ipa": "ˌpɔːɹtoʊˈnoʊvoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌpɔːɹtoʊˈnoʊvoʊ\">Porto-Novo</phoneme>",
+      "note": "Benin — por-toh-NOH-voh"
+    },
+    {
+      "key": "capital:GW",
+      "iso2": "GW",
+      "type": "capital",
+      "text": "Bissau",
+      "ipa": "bɪˈsaʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɪˈsaʊ\">Bissau</phoneme>",
+      "speakingRate": 0.9,
+      "note": "Guinea-Bissau — bih-SOW"
+    },
+    {
+      "key": "country:CD",
+      "iso2": "CD",
+      "type": "country",
+      "text": "DR Congo",
+      "ipa": "ˌdiːˈɑːɹ ˈkɒŋɡoʊ",
+      "ssmlInner": "<say-as interpret-as=\"characters\">DR</say-as> Congo",
+      "note": "Prevent TTS from reading DR as Doctor"
+    },
+    {
+      "key": "country:SZ",
+      "iso2": "SZ",
+      "type": "country",
+      "text": "Eswatini",
+      "ipa": "ˌɛswɑːˈtiːni",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌɛswɑːˈtiːni\">Eswatini</phoneme>",
+      "note": "es-wah-TEE-nee"
+    },
+    {
+      "key": "country:ST",
+      "iso2": "ST",
+      "type": "country",
+      "text": "São Tomé and Príncipe",
+      "ipa": "saʊ toʊˈmeɪ ænd ˈpɹɪnsɪpeɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"saʊ\">São</phoneme> <phoneme alphabet=\"ipa\" ph=\"toʊˈmeɪ\">Tomé</phoneme> and <phoneme alphabet=\"ipa\" ph=\"ˈpɹɪnsɪpeɪ\">Príncipe</phoneme>",
+      "note": "sow toh-MAY and PRIN-sih-pay"
+    },
+    {
+      "key": "country:TL",
+      "iso2": "TL",
+      "type": "country",
+      "text": "Timor-Leste",
+      "ipa": "ˈtiːmɔːɹ ˈlɛsteɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈtiːmɔːɹ\">Timor</phoneme>-<phoneme alphabet=\"ipa\" ph=\"ˈlɛsteɪ\">Leste</phoneme>",
+      "note": "TEE-mor LES-tay"
+    },
+    {
+      "key": "country:LI",
+      "iso2": "LI",
+      "type": "country",
+      "text": "Liechtenstein",
+      "ipa": "ˈlɪktənstaɪn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈlɪktənstaɪn\">Liechtenstein</phoneme>",
+      "note": "LIK-ten-stine"
+    },
+    {
+      "key": "country:AZ",
+      "iso2": "AZ",
+      "type": "country",
+      "text": "Azerbaijan",
+      "ipa": "ˌæzɚbaɪˈdʒɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌæzɚbaɪˈdʒɑːn\">Azerbaijan</phoneme>",
+      "note": "az-er-by-JAHN"
+    },
+    {
+      "key": "country:KG",
+      "iso2": "KG",
+      "type": "country",
+      "text": "Kyrgyzstan",
+      "ipa": "ˈkɪɹɡɪstɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkɪɹɡɪstɑːn\">Kyrgyzstan</phoneme>",
+      "note": "KEER-gih-stahn"
+    },
+    {
+      "key": "country:TJ",
+      "iso2": "TJ",
+      "type": "country",
+      "text": "Tajikistan",
+      "ipa": "tɑːˌdʒiːkɪˈstɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"tɑːˌdʒiːkɪˈstɑːn\">Tajikistan</phoneme>",
+      "note": "tah-JEE-kih-stahn"
+    },
+    {
+      "key": "country:TM",
+      "iso2": "TM",
+      "type": "country",
+      "text": "Turkmenistan",
+      "ipa": "tɜːɹkˌmɛnɪˈstɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"tɜːɹkˌmɛnɪˈstɑːn\">Turkmenistan</phoneme>",
+      "note": "turk-men-ih-STAHN"
+    },
+    {
+      "key": "country:UZ",
+      "iso2": "UZ",
+      "type": "country",
+      "text": "Uzbekistan",
+      "ipa": "ʊzˌbɛkɪˈstɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ʊzˌbɛkɪˈstɑːn\">Uzbekistan</phoneme>",
+      "note": "ooz-bek-ih-STAHN"
+    },
+    {
+      "key": "country:MZ",
+      "iso2": "MZ",
+      "type": "country",
+      "text": "Mozambique",
+      "ipa": "ˌmoʊzæmˈbiːk",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌmoʊzæmˈbiːk\">Mozambique</phoneme>",
+      "note": "moh-zam-BEEK"
+    },
+    {
+      "key": "country:MR",
+      "iso2": "MR",
+      "type": "country",
+      "text": "Mauritania",
+      "ipa": "ˌmɔːɹɪˈteɪniə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌmɔːɹɪˈteɪniə\">Mauritania</phoneme>",
+      "note": "mor-ih-TAY-nee-uh"
+    },
+    {
+      "key": "country:SC",
+      "iso2": "SC",
+      "type": "country",
+      "text": "Seychelles",
+      "ipa": "seɪˈʃɛlz",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"seɪˈʃɛlz\">Seychelles</phoneme>",
+      "note": "say-SHELZ"
+    },
+    {
+      "key": "country:KM",
+      "iso2": "KM",
+      "type": "country",
+      "text": "Comoros",
+      "ipa": "ˈkɒməɹoʊz",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkɒməɹoʊz\">Comoros</phoneme>",
+      "note": "KOM-uh-rohz"
+    },
+    {
+      "key": "country:KI",
+      "iso2": "KI",
+      "type": "country",
+      "text": "Kiribati",
+      "ipa": "ˈkɪɹɪbæs",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkɪɹɪbæs\">Kiribati</phoneme>",
+      "note": "KEER-ih-bahss (ti is pronounced s in Gilbertese)"
+    },
+    {
+      "key": "country:VU",
+      "iso2": "VU",
+      "type": "country",
+      "text": "Vanuatu",
+      "ipa": "ˌvɑːnuˈɑːtuː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌvɑːnuˈɑːtuː\">Vanuatu</phoneme>",
+      "note": "vah-noo-AH-too"
+    },
+    {
+      "key": "country:TV",
+      "iso2": "TV",
+      "type": "country",
+      "text": "Tuvalu",
+      "ipa": "tuːˈvɑːluː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"tuːˈvɑːluː\">Tuvalu</phoneme>",
+      "note": "too-VAH-loo"
+    },
+    {
+      "key": "country:NR",
+      "iso2": "NR",
+      "type": "country",
+      "text": "Nauru",
+      "ipa": "nɑːˈuːɹuː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"nɑːˈuːɹuː\">Nauru</phoneme>",
+      "note": "nah-OO-roo"
+    },
+    {
+      "key": "country:CZ",
+      "iso2": "CZ",
+      "type": "country",
+      "text": "Czechia",
+      "ipa": "ˈtʃɛkiə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈtʃɛkiə\">Czechia</phoneme>",
+      "note": "CHEK-ee-uh"
+    },
+    {
+      "key": "country:DJ",
+      "iso2": "DJ",
+      "type": "country",
+      "text": "Djibouti",
+      "ipa": "dʒɪˈbuːti",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"dʒɪˈbuːti\">Djibouti</phoneme>",
+      "note": "ji-BOO-tee"
+    },
+    {
+      "key": "country:LS",
+      "iso2": "LS",
+      "type": "country",
+      "text": "Lesotho",
+      "ipa": "ləˈsuːtuː",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ləˈsuːtuː\">Lesotho</phoneme>",
+      "note": "luh-SOO-too"
+    },
+    {
+      "key": "country:NE",
+      "iso2": "NE",
+      "type": "country",
+      "text": "Niger",
+      "ipa": "niːˈʒɛɹ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"niːˈʒɛɹ\">Niger</phoneme>",
+      "note": "nee-ZHAIR"
+    },
+    {
+      "key": "country:QA",
+      "iso2": "QA",
+      "type": "country",
+      "text": "Qatar",
+      "ipa": "ˈkɑːtɑːɹ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈkɑːtɑːɹ\">Qatar</phoneme>",
+      "note": "KAH-tar"
+    },
+    {
+      "key": "country:LA",
+      "iso2": "LA",
+      "type": "country",
+      "text": "Laos",
+      "ipa": "laʊs",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"laʊs\">Laos</phoneme>",
+      "speakingRate": 0.9,
+      "note": "LOWS (rhymes with house)"
+    },
+    {
+      "key": "country:MM",
+      "iso2": "MM",
+      "type": "country",
+      "text": "Myanmar",
+      "ipa": "mjɑːnˈmɑːɹ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"mjɑːnˈmɑːɹ\">Myanmar</phoneme>",
+      "note": "myahn-MAR"
+    },
+    {
+      "key": "country:BN",
+      "iso2": "BN",
+      "type": "country",
+      "text": "Brunei",
+      "ipa": "bɹuːˈnaɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɹuːˈnaɪ\">Brunei</phoneme>",
+      "note": "broo-NY"
+    },
+    {
+      "key": "country:BT",
+      "iso2": "BT",
+      "type": "country",
+      "text": "Bhutan",
+      "ipa": "buːˈtɑːn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"buːˈtɑːn\">Bhutan</phoneme>",
+      "note": "boo-TAHN"
+    },
+    {
+      "key": "country:BF",
+      "iso2": "BF",
+      "type": "country",
+      "text": "Burkina Faso",
+      "ipa": "bɚˌkiːnə ˈfɑːsoʊ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɚˈkiːnə\">Burkina</phoneme> <phoneme alphabet=\"ipa\" ph=\"ˈfɑːsoʊ\">Faso</phoneme>",
+      "note": "bur-KEE-nuh FAH-soh"
+    },
+    {
+      "key": "country:GW",
+      "iso2": "GW",
+      "type": "country",
+      "text": "Guinea-Bissau",
+      "ipa": "ˈɡɪni bɪˈsaʊ",
+      "ssmlInner": "Guinea-<phoneme alphabet=\"ipa\" ph=\"bɪˈsaʊ\">Bissau</phoneme>",
+      "note": "GIN-ee bih-SOW"
+    },
+    {
+      "key": "country:UY",
+      "iso2": "UY",
+      "type": "country",
+      "text": "Uruguay",
+      "ipa": "ˈjʊɹəɡwaɪ",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈjʊɹəɡwaɪ\">Uruguay</phoneme>",
+      "note": "YOOR-uh-gwy"
+    },
+    {
+      "key": "country:GY",
+      "iso2": "GY",
+      "type": "country",
+      "text": "Guyana",
+      "ipa": "ɡaɪˈænə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ɡaɪˈænə\">Guyana</phoneme>",
+      "note": "gy-AN-uh"
+    },
+    {
+      "key": "country:SR",
+      "iso2": "SR",
+      "type": "country",
+      "text": "Suriname",
+      "ipa": "ˈsʊɹɪnæm",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˈsʊɹɪnæm\">Suriname</phoneme>",
+      "note": "SOOR-ih-nam"
+    },
+    {
+      "key": "country:BH",
+      "iso2": "BH",
+      "type": "country",
+      "text": "Bahrain",
+      "ipa": "bɑːˈɹeɪn",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"bɑːˈɹeɪn\">Bahrain</phoneme>",
+      "note": "bah-RAYN"
+    },
+    {
+      "key": "country:DM",
+      "iso2": "DM",
+      "type": "country",
+      "text": "Dominica",
+      "ipa": "ˌdɒmɪˈniːkə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ˌdɒmɪˈniːkə\">Dominica</phoneme>",
+      "note": "dom-ih-NEE-kuh (distinguished from Dominican Republic)"
+    },
+    {
+      "key": "country:LC",
+      "iso2": "LC",
+      "type": "country",
+      "text": "Saint Lucia",
+      "ipa": "seɪnt ˈluːʃə",
+      "ssmlInner": "Saint <phoneme alphabet=\"ipa\" ph=\"ˈluːʃə\">Lucia</phoneme>",
+      "note": "saynt LOO-shuh"
+    },
+    {
+      "key": "country:AG",
+      "iso2": "AG",
+      "type": "country",
+      "text": "Antigua and Barbuda",
+      "ipa": "ænˈtiːɡə ænd bɑːɹˈbuːdə",
+      "ssmlInner": "<phoneme alphabet=\"ipa\" ph=\"ænˈtiːɡə\">Antigua</phoneme> and <phoneme alphabet=\"ipa\" ph=\"bɑːɹˈbuːdə\">Barbuda</phoneme>",
+      "note": "an-TEE-guh and bar-BOO-duh"
+    }
+  ]
+}

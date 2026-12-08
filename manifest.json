@@ -2,12 +2,14 @@
   "schemaVersion": "1.0.0",
   "id": "world-geography-anki-deck",
   "version": "1.0.0",
+  "latestVersion": "2.0.0",
   "title": "World Geography — Ultimate 195 Countries (Playable Atlas Anki Deck)",
   "createdAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
   "primarySite": "https://world-geography.com/",
   "distribution": [
+    "GitHub Release v2.0.0",
     "AnkiWeb Shared Decks",
-    "GitHub Release",
     "Educator & Geography Communities"
   ],
   "license": {
@@ -22,11 +24,15 @@
     "cardTemplates": 3,
     "cards": 585,
     "media_svgs": 585,
+    "media_mp3s": 390,
+    "media_total_v2": 975,
+    "ipaOverrides": 123,
     "microstateHalos": 66,
     "previews": 6
   },
   "deck": {
     "artifact": "dist/World-Geography-Ultimate-195-Countries.apkg",
+    "sha256": "84c5b78345bdeaccf5f6d9554302704a012913d905fde37888f478fa1df871d8",
     "modelName": "World Geography — Playable Atlas 195",
     "modelId": 1609459201,
     "deckName": "World Geography — Ultimate 195 Countries (Playable Atlas)",
@@ -45,9 +51,13 @@
   ],
   "files": {
     "dataset": "data/countries-195.json",
+    "pronunciationsManifest": "data/pronunciations-manifest.json",
+    "pronunciationLexicon": "data/pronunciation-lexicon.json",
     "schema": "schema.json",
     "templates": "templates/anki_templates.json",
+    "templatesV2": "templates/anki_templates_v2.json",
     "apkg": "dist/World-Geography-Ultimate-195-Countries.apkg",
+    "apkgV2": "dist/World-Geography-Ultimate-195-Countries-v2.apkg",
     "mediaDir": "media/",
     "previews": [
       "previews/card1-map-front-light-desktop.png",
@@ -61,10 +71,45 @@
       "scripts/generate_dataset_and_media.mjs",
       "scripts/build_anki_deck.py",
       "scripts/verify_anki_deck.py",
-      "scripts/render_previews.mjs"
+      "scripts/render_previews.mjs",
+      "scripts/build_anki_deck_v2.py",
+      "scripts/verify_anki_v2.py"
     ],
     "tests": [
-      "tests/world-geography-anki-deck.test.mjs"
+      "tests/world-geography-anki-deck.test.mjs",
+      "tests/world-geography-anki-deck-v2.test.mjs"
     ]
+  },
+  "v2": {
+    "version": "2.0.0",
+    "releaseTag": "v2.0.0",
+    "artifact": "dist/World-Geography-Ultimate-195-Countries-v2.apkg",
+    "sizeBytes": 5739760,
+    "sizeMb": 5.47,
+    "sha256": "2830a1b85af467452fafb776bbeb4e17e7911cf5a5cf592f0c14bc6bac22dac8",
+    "templates": "templates/anki_templates_v2.json",
+    "audioBankRef": "data/pronunciations-manifest.json",
+    "pronunciationLexiconRef": "data/pronunciation-lexicon.json",
+    "voice": "en-US-Neural2-J",
+    "loudnessLufs": -16,
+    "ipaOverridesCount": 123,
+    "modelName": "World Geography — Playable Atlas 195 v2 (Audio)",
+    "modelId": 1609459202,
+    "deckName": "World Geography — Ultimate 195 Countries v2 (Audio + Vector Atlas)",
+    "deckId": 2059400196,
+    "counts": {
+      "countries": 195,
+      "notes": 195,
+      "cardTemplates": 3,
+      "cards": 585,
+      "media_svgs": 585,
+      "media_mp3s": 390,
+      "media_total": 975
+    },
+    "antiSpoiler": {
+      "card1FrontAudio": false,
+      "card2FrontAudio": "CountryAudio only (zero CapitalAudio)",
+      "card3FrontAudio": false
+    }
   }
 }

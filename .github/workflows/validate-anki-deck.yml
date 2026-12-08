@@ -25,16 +25,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verify SQLite .apkg archive, 585 cards, 585 vector SVGs & live HTTP 200 URLs
+      - name: Verify v2.0 Audio + Vector .apkg (585 cards, 585 SVGs + 390 MP3s, anti-spoiler & live HTTP 200 URLs)
+        run: python3 scripts/verify_anki_v2.py
+
+      - name: Verify v1.0 Vector-Only .apkg (backward compatibility, 585 cards, 585 SVGs & live HTTP 200 URLs)
         run: python3 scripts/verify_anki_deck.py
 
-      - name: Run Node schema, SVG, template, .apkg & 2x Retina preview test suite
-        run: node --test tests/world-geography-anki-deck.test.mjs
+      - name: Run Node v1 + v2 schema, SVG, audio manifest, SHA-256, anti-spoiler & 2x preview test suites
+        run: node --test tests/world-geography-anki-deck.test.mjs tests/world-geography-anki-deck-v2.test.mjs
 
-      - name: Verify official website .apkg mirror returns HTTP 200 & README previews exist
+      - name: Verify official v1 website mirror HTTP 200, README previews & zero tracking params
         run: |
           STATUS=$(curl -sI -o /dev/null -w "%{http_code}" "https://world-geography.com/downloads/anki/World-Geography-Ultimate-195-Countries.apkg")
-          echo "Official mirror HTTP status: $STATUS"
+          echo "Official v1 mirror HTTP status: $STATUS"
           test "$STATUS" -eq 200
           node -e '
             const fs = require("fs");
@@ -51,6 +54,12 @@ jobs:
               assert.ok(readme.includes(p), "Missing preview in README: " + p);
               assert.ok(fs.existsSync(p), "Missing preview file: " + p);
             }
+            assert.ok(readme.includes("World-Geography-Ultimate-195-Countries-v2.apkg"), "Missing v2 .apkg link in README");
+            assert.ok(readme.includes("World-Geography-Ultimate-195-Countries.apkg"), "Missing v1 compatibility link in README");
             assert.ok(readme.includes("https://docs.google.com/spreadsheets/d/1oJOqMauU2x00x6tyKpetIwZE84V7xl0VUBtNTUbSTYU/edit?usp=sharing"), "Missing live Google Sheet URL");
-            console.log("Mirror HTTP 200 & README preview verification passed.");
+            for (const f of ["README.md", "manifest.json", "data/pronunciations-manifest.json", "data/pronunciation-lexicon.json", "templates/anki_templates_v2.json"]) {
+              const content = fs.readFileSync(f, "utf8").toLowerCase();
+              assert.ok(!content.includes("utm_"), "Found utm_ tracking param in " + f);
+            }
+            console.log("Mirror HTTP 200, README v2+v1 links, previews & zero-utm verification passed.");
           '
